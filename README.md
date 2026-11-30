@@ -9,7 +9,6 @@ A collection of end-to-end business intelligence reports built in **Microsoft Po
 ```text
 ├── Project 2 Power BI.pbix     # Prism Insurance Policy, Claims & Customer Feedback Interactive Report
 ├── Project 3 Power BI.pbix     # UPI Digital Payments & Account Balance Analytics Interactive Report
-├── screenshots/                # Dashboard preview images
 └── README.md                   # Data modeling, ETL pipeline & report documentation
 ```
 
