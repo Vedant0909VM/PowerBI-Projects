@@ -1,4 +1,8 @@
 # Power BI Business Intelligence & Interactive Dashboards Portfolio
+![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?style=flat)
+![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-0078D4?style=flat)
+![Power Query](https://img.shields.io/badge/Power%20Query-M%20ETL-217346?style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-TSQL-CC2927?style=flat)
 
 A collection of end-to-end business intelligence reports built in **Microsoft Power BI Desktop**. These projects showcase SQL Server and Excel data integration, Power Query (`M`) ETL transformations, DAX calculated columns, multi-page report architecture, custom bookmark navigation, and interactive cross-filtering.
 
